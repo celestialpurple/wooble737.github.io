@@ -13,7 +13,7 @@
   --max-width: 860px;
   --wide-max: 1140px;
   --gutter: 24px;
-  --left-inset: max(var(--gutter), calc((100vw - var(--max-width)) / 2));
+  --left-inset: max(360px, calc((100vw - var(--max-width)) / 2));
   --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
 }
