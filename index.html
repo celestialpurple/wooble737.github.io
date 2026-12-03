@@ -15,9 +15,14 @@
 <body>
 
   <header class="hero">
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <button type="button" class="lang-btn" data-lang="ua">UA</button>
+    </div>
     <div class="wrap-left">
       <h1>celestialpurple</h1>
-      <p class="lede">
+      <p class="lede" data-i18n-en="I work with creators individually to bring a unique product that can grow with the brand." data-i18n-ua="I work with creators individually to bring a unique product that can grow with the brand.">
         I work with creators individually to bring a unique product that can grow with the brand.
       </p>
     </div>
@@ -25,8 +30,8 @@
 
   <section id="work">
     <div class="wrap-left">
-      <h2>Examples of Work</h2>
-      <p class="section-sub">Three recent edits.</p>
+      <h2 data-i18n-en="Examples of Work" data-i18n-ua="Examples of Work">Examples of Work</h2>
+      <p class="section-sub" data-i18n-en="Three recent edits." data-i18n-ua="Three recent edits.">Three recent edits.</p>
     </div>
     <div class="wrap">
       <div class="video-grid">
@@ -42,8 +47,8 @@
             </iframe>
           </div>
           <div class="video-meta">
-            <span class="video-title">Editor Debut video</span>
-            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=VIDEO_ID_1" target="_blank" rel="noopener">Watch on YouTube →</a>
+            <span class="video-title" data-i18n-en="Editor Debut video" data-i18n-ua="Editor Debut video">Editor Debut video</span>
+            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=VIDEO_ID_1" target="_blank" rel="noopener"><span data-i18n-en="Watch on YouTube" data-i18n-ua="Watch on YouTube">Watch on YouTube</span> →</a>
           </div>
         </article>
 
@@ -58,8 +63,8 @@
             </iframe>
           </div>
           <div class="video-meta">
-            <span class="video-title">Long-form video</span>
-            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=VIDEO_ID_2" target="_blank" rel="noopener">Watch on YouTube →</a>
+            <span class="video-title" data-i18n-en="Long-form video" data-i18n-ua="Long-form video">Long-form video</span>
+            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=VIDEO_ID_2" target="_blank" rel="noopener"><span data-i18n-en="Watch on YouTube" data-i18n-ua="Watch on YouTube">Watch on YouTube</span> →</a>
           </div>
         </article>
 
@@ -74,8 +79,8 @@
             </iframe>
           </div>
           <div class="video-meta">
-            <span class="video-title">Wedding short-film</span>
-            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=VIDEO_ID_3" target="_blank" rel="noopener">Watch on YouTube →</a>
+            <span class="video-title" data-i18n-en="Wedding short-film" data-i18n-ua="Wedding short-film">Wedding short-film</span>
+            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=VIDEO_ID_3" target="_blank" rel="noopener"><span data-i18n-en="Watch on YouTube" data-i18n-ua="Watch on YouTube">Watch on YouTube</span> →</a>
           </div>
         </article>
 
@@ -85,11 +90,11 @@
 
   <section id="approach" class="approach">
     <div class="wrap-left">
-      <h2>How I Work</h2>
-      <p>
+      <h2 data-i18n-en="How I Work" data-i18n-ua="How I Work">How I Work</h2>
+      <p data-i18n-en="todo" data-i18n-ua="todo">
         todo
       </p>
-      <p>
+      <p data-i18n-en="unique and professional work" data-i18n-ua="unique and professional work">
         unique and professional work
       </p>
     </div>
@@ -97,21 +102,21 @@
 
   <footer>
     <div class="wrap">
-      <h2>Get in Touch</h2>
-      <p class="section-sub">Reach out directly through discord or email</p>
+      <h2 data-i18n-en="Get in Touch" data-i18n-ua="Get in Touch">Get in Touch</h2>
+      <p class="section-sub" data-i18n-en="Reach out directly through discord or email" data-i18n-ua="Reach out directly through discord or email">Reach out directly through discord or email</p>
 
       <div class="contact-list">
         <div class="contact-row">
-          <span class="contact-label">Email</span>
+          <span class="contact-label" data-i18n-en="Email" data-i18n-ua="Email">Email</span>
           <span class="contact-value">o5457833@gmail.com</span>
         </div>
         <div class="contact-row">
-          <span class="contact-label">Discord</span>
+          <span class="contact-label" data-i18n-en="Discord" data-i18n-ua="Discord">Discord</span>
           <span class="contact-value">@celestialpurple</span>
         </div>
       </div>
 
-      <p class="footer-note">© <span id="year"></span> celestialpurple - All rights reserved.</p>
+      <p class="footer-note">© <span id="year"></span> <span data-i18n-en="celestialpurple - All rights reserved." data-i18n-ua="celestialpurple - All rights reserved.">celestialpurple - All rights reserved.</span></p>
     </div>
   </footer>
 
