@@ -11,6 +11,9 @@
   --text-faint: #7d7188;
   --radius: 6px;
   --max-width: 860px;
+  --wide-max: 1140px;
+  --gutter: 24px;
+  --left-inset: max(var(--gutter), calc((100vw - var(--max-width)) / 2));
   --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
 }
@@ -46,6 +49,21 @@ a:hover, a:focus-visible {
   padding: 0 24px;
 }
 
+.wrap-left {
+  margin-left: var(--left-inset);
+  margin-right: var(--gutter);
+  max-width: var(--wide-max);
+}
+
+@media (max-width: 720px) {
+  .wrap-left {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: var(--max-width);
+    padding: 0 var(--gutter);
+  }
+}
+
 /* Header / Hero */
 header.hero {
   padding: 112px 0 88px;
@@ -63,7 +81,7 @@ h1 {
 .hero p.lede {
   font-size: 18px;
   color: var(--text-dim);
-  max-width: 56ch;
+  max-width: 70ch;
 }
 
 /* Section shells */
@@ -86,6 +104,14 @@ h2 {
   color: var(--text-dim);
   font-size: 15px;
   margin-bottom: 40px;
+}
+
+#work .wrap-left .section-sub {
+  margin-bottom: 0;
+}
+
+#work > .wrap {
+  margin-top: 40px;
 }
 
 /* Video grid */
@@ -141,7 +167,7 @@ h2 {
 /* Approach */
 .approach p {
   color: var(--text-dim);
-  max-width: 62ch;
+  max-width: 72ch;
   margin-bottom: 16px;
   font-size: 16px;
 }
